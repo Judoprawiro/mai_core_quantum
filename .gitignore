@@ -1,0 +1,16 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+venv/
+.venv/
+python_bridge/venv/
+python_bridge/.venv/
+__pycache__/
+python_bridge/__pycache__/
+*.pyc
+public/assets/aistudio/

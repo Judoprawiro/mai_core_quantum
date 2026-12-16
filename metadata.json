@@ -1,0 +1,6 @@
+{
+  "name": "KuantumLab — Simulator Sirkuit Kuantum & OpenQASM",
+  "description": "Laboratorium interaktif TypeScript untuk merancang sirkuit kuantum, memvisualisasikan superposisi dan entanglement, mengekspor ke OpenQASM 2.0, serta mengeksekusi simulasi melalui REST API backend.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
