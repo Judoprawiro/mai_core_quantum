@@ -6,10 +6,22 @@ Laboratorium interaktif berbasis **React + TypeScript** dan **Express** (menduku
 
 ## 📸 Tampilan Antarmuka (Bilingual: Indonesia & English)
 
-| Perancang Sirkuit, Statevector & Bola Bloch | Eksekusi REST API, Logika TS & Pitch Deck |
+| Perancang Sirkuit, Statevector & Bola Bloch | Autopilot Test Runner AI & OpenQASM 2.0 |
 | :---: | :---: |
-| ![KuantumLab Circuit & Statevector Visualizer](docs/screenshots/kuantumlab-circuit-visualizer.png) | ![KuantumLab REST API & Pitch Deck](docs/screenshots/kuantumlab-rest-api-deck.png) |
-| *Sirkuit interaktif, evolusi amplitudo, Bola Bloch tereduksi, dan ekspor OpenQASM 2.0* | *Eksekusi backend Node.js/Qiskit, perbandingan reversibilitas TS, dan Pitch Deck teknis* |
+| ![KuantumLab Circuit & Statevector Visualizer](docs/screenshots/kuantumlab-circuit-visualizer.png) | ![KuantumLab Autopilot & OpenQASM 2.0](docs/screenshots/kuantumlab-autopilot-openqasm.png) |
+| *Sirkuit interaktif (01), evolusi statevector & Bola Bloch tereduksi (02)* | *Autopilot Test Runner + selector engine (03) & ekspor OpenQASM 2.0 (04)* |
+
+| REST API 3-Tier & Padanan Logika TypeScript | Pitch Deck Teknis & Bridge Python FastAPI + Qiskit |
+| :---: | :---: |
+| ![KuantumLab REST API & TypeScript Logic](docs/screenshots/kuantumlab-rest-api-deck.png) | ![KuantumLab Pitch Deck](docs/screenshots/kuantumlab-pitch-deck.png) |
+| *Eksekusi REST API 3-tier (05) & perbandingan logika klasik TypeScript (06)* | *Deck teknis portofolio 6 slide (07) — siap presentasi & unduh `.md`* |
+
+<details>
+<summary>📷 Lihat respons live <strong>FastAPI + Qiskit Aer Bridge</strong> (<code>POST /execute</code> 200 OK)</summary>
+
+![KuantumLab Qiskit OpenQASM Bridge](docs/screenshots/kuantumlab-qiskit-bridge.png)
+
+</details>
 
 ---
 
@@ -79,9 +91,12 @@ Laboratorium interaktif berbasis **React + TypeScript** dan **Express** (menduku
 │   └── README.md                    # Panduan setup microservice Python
 └── docs/
     ├── PITCH_DECK.md                # Dokumentasi & pitch deck teknis untuk kompetisi/portofolio
-    └── screenshots/                 # Tangkapan layar UI untuk halaman utama GitHub
+    └── screenshots/                 # Tangkapan layar UI KuantumLab v2.0 untuk halaman utama GitHub
         ├── kuantumlab-circuit-visualizer.png
-        └── kuantumlab-rest-api-deck.png
+        ├── kuantumlab-autopilot-openqasm.png
+        ├── kuantumlab-rest-api-deck.png
+        ├── kuantumlab-pitch-deck.png
+        └── kuantumlab-qiskit-bridge.png
 ```
 
 ---

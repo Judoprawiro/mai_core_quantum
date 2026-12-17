@@ -6,10 +6,22 @@ An interactive **React + TypeScript** and **Express** quantum computing laborato
 
 ## 📸 Interface Preview (Bilingual: English & Indonesian)
 
-| Quantum Circuit Designer, Statevector & Bloch Sphere | REST API Execution, TS Logic & Pitch Deck |
+| Circuit Designer, Statevector & Bloch Sphere | AI Autopilot Test Runner & OpenQASM 2.0 |
 | :---: | :---: |
-| ![KuantumLab Circuit & Statevector Visualizer](docs/screenshots/kuantumlab-circuit-visualizer.png) | ![KuantumLab REST API & Pitch Deck](docs/screenshots/kuantumlab-rest-api-deck.png) |
-| *Interactive circuit grid, amplitude evolution, reduced Bloch spheres, and OpenQASM 2.0 export* | *Node.js/Qiskit backend execution, TypeScript reversibility comparison, and technical Pitch Deck* |
+| ![KuantumLab Circuit & Statevector Visualizer](docs/screenshots/kuantumlab-circuit-visualizer.png) | ![KuantumLab Autopilot & OpenQASM 2.0](docs/screenshots/kuantumlab-autopilot-openqasm.png) |
+| *Interactive circuit grid (01), statevector & reduced Bloch spheres (02)* | *Autopilot Test Runner + engine selector (03) & OpenQASM 2.0 export (04)* |
+
+| 3-Tier REST API & TypeScript Logic Comparison | Technical Pitch Deck & Qiskit FastAPI Bridge |
+| :---: | :---: |
+| ![KuantumLab REST API & TypeScript Logic](docs/screenshots/kuantumlab-rest-api-deck.png) | ![KuantumLab Pitch Deck](docs/screenshots/kuantumlab-pitch-deck.png) |
+| *3-tier REST API execution (05) & classical TypeScript comparison (06)* | *6-slide interactive technical Pitch Deck (07) with `.md` export* |
+
+<details>
+<summary>📷 View live <strong>FastAPI + Qiskit Aer Bridge</strong> execution (<code>POST /execute</code> 200 OK)</summary>
+
+![KuantumLab Qiskit OpenQASM Bridge](docs/screenshots/kuantumlab-qiskit-bridge.png)
+
+</details>
 
 ---
 
@@ -79,9 +91,12 @@ An interactive **React + TypeScript** and **Express** quantum computing laborato
 │   └── README.md                    # Python microservice setup guide
 └── docs/
     ├── PITCH_DECK.md                # Technical documentation & pitch deck
-    └── screenshots/                 # UI screenshots for repository README
+    └── screenshots/                 # Clean UI screenshots for repository README
         ├── kuantumlab-circuit-visualizer.png
-        └── kuantumlab-rest-api-deck.png
+        ├── kuantumlab-autopilot-openqasm.png
+        ├── kuantumlab-rest-api-deck.png
+        ├── kuantumlab-pitch-deck.png
+        └── kuantumlab-qiskit-bridge.png
 ```
 
 ---
