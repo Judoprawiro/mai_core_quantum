@@ -1049,7 +1049,7 @@ export function appendUnitaryInverse(gates: CircuitGate[]): CircuitGate[] {
 }
 
 export const PYTHON_QISKIT_BRIDGE_CODE = `# Jalankan: pip install -r python_bridge/requirements.txt
-# lalu: python -m uvicorn main:app --host 127.0.0.1 --port 8000 --reload --reload-exclude "venv/*"
+# lalu: python -m uvicorn main:app --host 127.0.0.1 --port 8000
 
 import os
 import time

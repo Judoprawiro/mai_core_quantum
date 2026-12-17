@@ -299,7 +299,7 @@ export const CloudExecutionPanel: React.FC<CloudExecutionPanelProps> = ({
               </div>
 
               <div className="text-[11px] text-slate-600 font-mono bg-white border border-slate-200 rounded px-2.5 py-2 overflow-x-auto">
-                cd python_bridge &amp;&amp; pip install -r requirements.txt &amp;&amp; python -m uvicorn main:app --host 127.0.0.1 --port 8000 --reload --reload-exclude &quot;venv/*&quot;
+                cd python_bridge &amp;&amp; pip install -r requirements.txt &amp;&amp; python -m uvicorn main:app --host 127.0.0.1 --port 8000
               </div>
             </div>
           )}

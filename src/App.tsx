@@ -6,6 +6,8 @@ import { QasmAndCodePanel } from './components/QasmAndCodePanel';
 import { CloudExecutionPanel } from './components/CloudExecutionPanel';
 import { ClassicalComparisonLab } from './components/ClassicalComparisonLab';
 import { PitchDeckSection } from './components/PitchDeckSection';
+import { AutopilotPanel } from './components/AutopilotPanel';
+import type { CircuitViewSyncPayload } from './lib/autopilotRunner';
 import { UI_COPY, useLanguage } from './lib/i18n';
 import {
   PRESET_CIRCUITS,
@@ -64,6 +66,17 @@ export default function App() {
     const maxStep = parsedGates.reduce((m, g) => Math.max(m, g.step), 0);
     setNumColumns(Math.max(6, maxStep + 2));
     setActiveStep(maxStep + 1);
+  };
+
+  const handleSyncFromAutopilot = (sync: CircuitViewSyncPayload) => {
+    setNumQubits(sync.numQubits);
+    setGates(sync.gates);
+    const maxStep = sync.gates.reduce((m, g) => Math.max(m, g.step), -1);
+    setNumColumns(Math.max(6, maxStep + 2));
+    setActiveStep(sync.activeStep);
+    if (sync.backendResult !== undefined) {
+      setLastResult(sync.backendResult);
+    }
   };
 
   const handleExecuteBackend = async (options?: {
@@ -189,6 +202,12 @@ export default function App() {
               {copy.nav.circuit}
             </a>
             <a
+              href="#autopilot"
+              className="hover:text-slate-900 transition-colors whitespace-nowrap shrink-0"
+            >
+              {copy.nav.autopilot}
+            </a>
+            <a
               href="#openqasm"
               className="hover:text-slate-900 transition-colors whitespace-nowrap shrink-0"
             >
@@ -199,12 +218,6 @@ export default function App() {
               className="hover:text-slate-900 transition-colors whitespace-nowrap shrink-0"
             >
               {copy.nav.restApi}
-            </a>
-            <a
-              href="#konsep-ts"
-              className="hover:text-slate-900 transition-colors whitespace-nowrap shrink-0"
-            >
-              {copy.nav.tsConcepts}
             </a>
             <a
               href="#deck-teknis"
@@ -331,6 +344,23 @@ export default function App() {
             snapshots={simulation.snapshots}
             activeStep={activeStep}
             onSelectStep={setActiveStep}
+          />
+        </section>
+
+        {/* Stage 3: Autopilot Test Runner & AI Failure Diagnostics */}
+        <section className="space-y-4">
+          <div className="flex items-baseline justify-between gap-4">
+            <h2 className="text-lg font-semibold text-slate-900">
+              {copy.sections.sAutopilotTitle}
+            </h2>
+            <span className="text-xs text-slate-500 hidden sm:inline">
+              {copy.sections.sAutopilotHint}
+            </span>
+          </div>
+
+          <AutopilotPanel
+            onSyncCircuitView={handleSyncFromAutopilot}
+            onSyncBackendResult={(res) => setLastResult(res)}
           />
         </section>
 
